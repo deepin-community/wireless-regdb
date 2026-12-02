@@ -9,3 +9,5 @@ variables:
   SALSA_CI_DISABLE_BUILD_PACKAGE_I386: 'true'
   SALSA_CI_DISABLE_BUILD_PACKAGE_ANY: 'true'
   SALSA_CI_DISABLE_CROSSBUILD_ARM64: 'true'
+  # watch version 5 isn't supported in trixie, but that doesn't matter
+  SALSA_CI_DISABLE_USCAN: 'true'
